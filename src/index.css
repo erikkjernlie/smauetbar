@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-bar-green-darker text-bar-cream font-sans antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-bar-green-darker;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-bar-gold-muted rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-bar-gold;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-3 bg-bar-gold text-bar-green-darker font-semibold rounded
+           hover:bg-bar-gold-light transition-all duration-300 shadow-lg hover:shadow-xl
+           hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-8 py-3 border-2 border-bar-gold text-bar-gold font-semibold rounded
+           hover:bg-bar-gold hover:text-bar-green-darker transition-all duration-300 shadow-lg hover:shadow-xl
+           hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-serif font-bold text-bar-gold text-center mb-12 tracking-wide;
+  }
+
+  .card {
+    @apply bg-bar-green/80 backdrop-blur-sm border border-bar-green-light/40 rounded-lg shadow-xl;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+  }
+}
